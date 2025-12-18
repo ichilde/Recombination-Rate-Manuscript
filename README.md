@@ -25,3 +25,12 @@ This directory includes:
 
 ## Retention of Genes in Low and High Recombining Regions in Divergent Mammals
 
+The R scripts and other necessary files are located in the directory titled, **Retention of Genes in Recombining Regions**.
+
+This directory includes:
+
+* **Recombination Rate Gene Database** which includes the list of genes, their coordinates, their chromosome, and their recombination rate category information. The mammals include: aardvark, nine-banded armadillo, greater mouse-eared bat, pig, Asian elephant, domestic dog, house mouse, white rhino, Hoffmann's two-toed sloth, domestic cat and human. 
+
+* **Conserved Recombining Rate Genes**: the list of genes in the autosomes and X chromosome that are found to be conserved in low and high recombination rates in the ancestral placental mammal.
+
+* **R scripts** to identify genes that have retained a low or high recombination rate in each specific mammal.
