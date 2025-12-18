@@ -34,3 +34,5 @@ This directory includes:
 * **Conserved Recombining Rate Genes**: the list of genes in the autosomes and X chromosome that are found to be conserved in low and high recombination rates in the ancestral placental mammal.
 
 * **R scripts** to identify genes that have retained a low or high recombination rate in each specific mammal in the autosomes and the X chromosome.
+
+* Directory to generate gene databases with attached recombination rate information. It includes the averaged recombination maps, GFF files only highlighting the genes, the LOC identification files and the R scripts to generate the databases
