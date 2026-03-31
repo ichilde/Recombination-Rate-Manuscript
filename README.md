@@ -2,7 +2,7 @@
 
 This repository contains the code and necessary files used in the manuscript Childers IR, et al. (2026). In prep.
 
-Raw sequencing reads for the aardvark and Hoffmann's two-toed sloth can be found on NCBI:
+Raw sequencing reads for the aardvark and Hoffmann's two-toed sloth can be found on NCBI: **TBD**
 
 If you use any of the scripts or files, please cite: Childers, I.R., Foley, N.M., Bredemeyer, K.R., Murphy, W.J. Comparative Analysis of Placental Mammal Recombination Maps Reveals the Ancestral Recombination Landscape (2026). In prep.  
 
@@ -35,4 +35,4 @@ This directory includes:
 
 * **R scripts** to identify genes that have retained a low or high recombination rate in each specific mammal in the autosomes and the X chromosome.
 
-* Directory to generate gene databases with attached recombination rate information. It includes the averaged recombination maps, GFF files only highlighting the genes, the LOC identification files and the R scripts to generate the databases
+* Directory to generate gene databases with attached recombination rate information. It includes the averaged recombination maps, the LOC identification files and the R scripts to generate the databases
