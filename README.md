@@ -2,7 +2,7 @@
 
 This repository contains the code and necessary files used in the manuscript Childers IR, et al. (2026). In prep.
 
-Raw sequencing reads for the aardvark and Hoffmann's two-toed sloth can be found on NCBI: **TBD**
+Raw sequencing reads and the genome assemblies for the aardvark and Hoffmann's two-toed sloth can be found on NCBI: **TBD**
 
 If you use any of the scripts or files, please cite: Childers, I.R., Foley, N.M., Bredemeyer, K.R., Murphy, W.J. Comparative Analysis of Placental Mammal Recombination Maps Reveals the Ancestral Recombination Landscape (2026). In prep.  
 
