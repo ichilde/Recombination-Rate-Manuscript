@@ -1,0 +1,1 @@
+These trees were generated from the ancestral low (ALR) and high (AHR) recombining regions from the Zoonomia (Foley et al., 2023) alignment.
