@@ -4,7 +4,8 @@ This repository contains the code and necessary files used in the manuscript Chi
 
 Raw sequencing reads and the genome assemblies for the aardvark and Hoffmann's two-toed sloth can be found on NCBI: **TBD**
 
-If you use any of the scripts or files, please cite: Childers, I.R., Foley, N.M., Bredemeyer, K.R., Murphy, W.J. Comparative Analysis of Placental Mammal Recombination Maps Reveals the Ancestral Recombination Landscape (2026). In review.  
+If you use any of the scripts or files, please cite: Childers IR, Foley NM, Bredemeyer KR, Murphy WJ. 2026. Comparative genomics reveals the ancestral recombination landscape of placental mammals. bioRxiv 2026.04.02.716207. https://www.biorxiv.org/content/10.64898/2026.04.02.716207v1.abstract.
+
 
 The directories are divided into two main analysis: identification of regions that have retained low or high recombination rates and retention of genes in low and high recombining regions in divergent mammals.
 
