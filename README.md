@@ -6,8 +6,11 @@ Raw sequencing reads and the genome assemblies for the aardvark and Hoffmann's t
 
 If you use any of the scripts or files, please cite: Childers IR, Foley NM, Bredemeyer KR, Murphy WJ. 2026. Comparative genomics reveals the ancestral recombination landscape of placental mammals. bioRxiv 2026.04.02.716207. https://www.biorxiv.org/content/10.64898/2026.04.02.716207v1.abstract.
 
+The aardvark and Hoffmann's two-toed sloth's recombination maps generated in this study is located in the directory, **Aardvark and Sloth Recombination Maps**. 
 
-The directories are divided into two main analysis: identification of regions that have retained low or high recombination rates and retention of genes in low and high recombining regions in divergent mammals.
+The Zoonomia trees generated from ALR and AHR regions are located in the directory, **ALR and AHR Trees**.
+
+The last two directories are divided into two main analysis: identification of regions that have retained low or high recombination rates and retention of genes in low and high recombining regions in divergent mammals.
 
 ## Identification of regions that have retained low or high recombination
 
