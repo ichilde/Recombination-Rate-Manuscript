@@ -2,7 +2,7 @@
 
 This directory contains the R scripts used to identify collinear regions and their respective recombination rate category. One script runs the analysis based on human windows ("_human_ref.R") and the other on domestic cat windows ("cat_reference.R").
 
-This directory contains: 
+File sources: 
 
 * Averaged Recombination Maps:
    
